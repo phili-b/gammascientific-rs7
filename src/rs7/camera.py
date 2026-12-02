@@ -1,4 +1,4 @@
-"""Raw images from the camera service ``picam-web`` (a Raspberry Pi with an ams Mira220 color sensor).
+"""Raw images from the camera service ``picam-web`` (a Raspberry Pi with an indie Semiconductor Mira220 color sensor).
 
 Only the standard library and numpy are used. ``/api/capture/raw`` returns an ``.npz`` with the raw Bayer frames
 in digital numbers (DN) of the sensor mode (12 bit: 0-4095) and the metadata of every frame; the black level in the

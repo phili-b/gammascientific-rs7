@@ -19,7 +19,7 @@ extra dependency beyond the core package (the camera client uses only the standa
 
 The numbers on this page were measured with
 
-- an ams Mira220 color sensor (1600 x 1400 pixels, Bayer pattern GRBG, 12-bit raw) on a Raspberry Pi,
+- an indie Semiconductor Mira220 color sensor (1600 x 1400 pixels, Bayer pattern GRBG, 12-bit raw) on a Raspberry Pi,
 - an X-Rite ColorChecker Classic (24 patches),
 - the RS-7 as the only light on the chart.
 
